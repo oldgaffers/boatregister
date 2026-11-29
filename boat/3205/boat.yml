@@ -1,12 +1,14 @@
 name: Molly
 oga_no: 3205
-generic_type: Yacht
+generic_type:
+- Yacht
 rig_type: Cutter
-mainsail_type: gaff
 short_description: |-
   *Molly* is a Cornish Crabber 26, featured in Practical Boat Owner, 2010.
 full_description: |-
-  *Molly* now coastal cruises between Chichester and Weymouth with ambitions to go further west someday! She was featured in Practical Boat Owner 'Birth of a new boat'.
+  *Molly* now coastal cruises between Chichester and Weymouth with ambitions to go
+  further west someday! She was featured in Practical Boat Owner 'Birth of a new
+  boat'.
 year: 2010
 year_is_approximate: false
 designer:
@@ -35,15 +37,18 @@ ownerships:
   start: 2010
   end: 2021
   share: 64
-- name: Jonathan Baynton
+- member: 6815
+  id: 35310
   start: '2022'
   share: 32
   current: true
+  note: please check this is not a namesake
 - member: 6815
   id: 35311
   start: '2022'
   share: 32
   current: true
+  note: name on record but withheld
 image_key: xZFQ6j
 handicap_data:
   beam: 2.996
@@ -56,6 +61,13 @@ handicap_data:
   draft_keel_down: 1.981
   moving_keel: true
   moving_keel_type: Centreboard
+  main:
+    type: gaff
 created_at: '2020-04-25T17:46:19.939848+00:00'
 id: 7fd544f2-ced8-4a59-89cc-df175dd06987
+sail_type:
+- gaff
+lastModified: '2026-11-29T02:01:37Z'
+year_of_build:
+  value: 2010
 updated_at: '2026-11-29'
