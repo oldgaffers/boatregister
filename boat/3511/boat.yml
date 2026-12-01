@@ -1,12 +1,25 @@
 name: Young Larry
 oga_no: 3511
-generic_type: Yacht
+generic_type:
+- Yacht
 rig_type: Yawl
-mainsail_type: gaff
 short_description: |-
-  *Young Larry* is named after *Larry*, a boat previously owned by her designer Dick Couture. Built of steel, she has sailed in the Mediterranean and also done the Northwest Passage.
+  *Young Larry* is named after *Larry*, a boat previously owned by her designer
+  Dick Couture. Built of steel, she has sailed in the Mediterranean and also done
+  the Northwest Passage.
 full_description: |-
-  'Young Larry' is named after one of her designer, Dick Couture's, earlier boats named 'Larry', and [also in the OGA Boat Register,](https://www.oga.org.uk/boat/larry) 'Young Larry' has a steel hull built by Terry Erskine in Gozo, Malta, with fit-out completed by designer and first owner Dick Couture. Completed 1995 she has cruised in the Eastern Mediterranean and Turkish waters. Kept in Palma for a number of years 'Young Larry' was sold 2009 to new owners who took her through the Northwest Passage in 2010 and completed the circumnavigation of North America in 2011.  She is now based in Western Scotland.
+  'Young Larry' is named after one of her designer, Dick Couture's, earlier boats
+  named 'Larry', and [also in the OGA Boat
+  Register,](https://www.oga.org.uk/boat/larry)
+
+  'Young Larry' has a steel hull built by Terry Erskine in Gozo, Malta, with
+  fit-out completed by designer and first owner Dick Couture. Completed 1995 she
+  has cruised in the Eastern Mediterranean and Turkish waters.
+
+  Kept in Palma for a number of years 'Young Larry' was sold 2009 to new owners
+  who took her through the Northwest Passage in 2010 and completed the
+  circumnavigation of North America in 2011.  She is now based in Western
+  Scotland.
 year: 1995
 year_is_approximate: false
 designer:
@@ -19,13 +32,19 @@ place_built: Xewkija, Gozo
 construction_material: steel
 spar_material: wood
 construction_details: Steel
-selling_status: for_sale
+selling_status: not_for_sale
 for_sales:
 - created_at: '2024-12-22T06:50:01.581Z'
-  sales_text: |-
-    An incredible boat with an impressive logbook.  Young Larry cruised extensively in the Mediterranean; transitted the NWP and circumnavigated North America in 2010-11; she returned to Western Greenland and Baffin Island; and has been cruising on the West Coast of Scotland since 2019. She is as solid a cruising boat as you can imagine.  New mainsail 2021, new topsail 2022, new galley stove 2022.  Absolutely gorgeous below.  Engine is a Yanmar 45 hp and is in good shape.  Well maintained and currently being well looked after in Kerrera.
-  flexibility: normal
   asking_price: 130000
+  sales_text: |-
+    An incredible boat with an impressive logbook.  Young Larry cruised extensively
+    in the Mediterranean; transitted the NWP and circumnavigated North America in
+    2010-11; she returned to Western Greenland and Baffin Island; and has been
+    cruising on the West Coast of Scotland since 2019. She is as solid a cruising
+    boat as you can imagine.  New mainsail 2021, new topsail 2022, new galley stove
+    2022.  Absolutely gorgeous below.  Engine is a Yanmar 45 hp and is in good
+    shape.  Well maintained and currently being well looked after in Kerrera.
+  flexibility: normal
 home_country: USA
 home_port: Kerrera
 hull_form: long keel deep forefoot
@@ -36,11 +55,12 @@ ownerships:
   start: 1995
   end: 2009
   share: 64
-- name: Murray Buttner
+- name: Jennifer Heller
   start: 2019
   share: 32
   current: true
-- name: Jennifer Heller
+- member: 6302
+  id: 1049
   start: 2019
   share: 32
   current: true
@@ -63,10 +83,12 @@ handicap_data:
     foot: 6.401
     head: 5.182
     luff: 5.791
+    type: gaff
   mizzen:
     foot: 2.515
     head: 2.134
     luff: 2.667
+    type: gaff
   solent:
     hull_shape: Long keel - Standard
     measured_rating: 30.69968566089709
@@ -74,4 +96,9 @@ handicap_data:
   checked: true
 created_at: '2020-04-25T17:38:29.292603+00:00'
 id: 2e22b085-37f8-4816-8875-dc88d8bb9604
+sail_type:
+- gaff
+lastModified: '2026-12-01T02:02:18Z'
+year_of_build:
+  value: 1995
 updated_at: '2026-12-01'
