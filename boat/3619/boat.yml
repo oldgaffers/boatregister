@@ -1,8 +1,8 @@
 name: Tally Ho
 oga_no: 3619
-generic_type: Racing Yacht
+generic_type:
+- Racing Yacht
 rig_type: Cutter
-mainsail_type: gaff
 short_description: |-
   ***Tally Ho*** is a [gaff-rigged](https://en.m.wikipedia.org/wiki/Gaff-rigged
   "Gaff-rigged") [cutter](https://en.m.wikipedia.org/wiki/Cutter_(boat) "Cutter
@@ -11,7 +11,7 @@ short_description: |-
   Strange").^^[[1]](https://en.m.wikipedia.org/wiki/Tally_Ho_(yacht)#cite_note-Leather_2015-1)^^^^[[3]](https://en.m.wikipedia.org/wiki/Tally_Ho_(yacht)#cite_note-Clay_1999-3)^^
   The 48-foot (15 m) yacht was built at
   [Shoreham-by-Sea](https://en.m.wikipedia.org/wiki/Shoreham-by-Sea
-  "Shoreham-by-Sea"), [West Sussex](https://en.m.wikipedia.org/wiki/West_Sussex
+  "Shoreham-by-Sea"), [West Sussex](https://en.m.wikipedia.org/wiki/West\_Sussex
   "West Sussex") in England.
 full_description: |-
   ***Tally Ho*** is a [gaff-rigged](https://en.m.wikipedia.org/wiki/Gaff-rigged
@@ -21,7 +21,7 @@ full_description: |-
   Strange").^^[[1]](https://en.m.wikipedia.org/wiki/Tally_Ho_(yacht)#cite_note-Leather_2015-1)^^^^[[3]](https://en.m.wikipedia.org/wiki/Tally_Ho_(yacht)#cite_note-Clay_1999-3)^^
   The 48-foot (15 m) yacht was built at
   [Shoreham-by-Sea](https://en.m.wikipedia.org/wiki/Shoreham-by-Sea
-  "Shoreham-by-Sea"), [West Sussex](https://en.m.wikipedia.org/wiki/West_Sussex
+  "Shoreham-by-Sea"), [West Sussex](https://en.m.wikipedia.org/wiki/West\_Sussex
   "West Sussex") in England and has previously carried the names *Betty*,
   *Alciope*, and *Escape*. In 2017, the Albert Strange Association, then owners of
   the boat, sold it to an English boatbuilder (Leo Sampson Goolden) to be
@@ -29,6 +29,9 @@ full_description: |-
   is looking forward to his first cruise.
 year: 1910
 year_is_approximate: false
+designer:
+- name: Albert Strange
+  id: bb41d838-779a-40e4-8330-00460deb203f
 place_built: Shoreham-by-Sea, West Sussex
 construction_material: wood
 spar_material: wood
@@ -50,3 +53,11 @@ handicap_data:
   draft: 2.286
   length_on_deck: 14.63
   length_on_waterline: 13.564
+  main:
+    type: gaff
+sail_type:
+- gaff
+lastModified: '2024-05-18T01:47:27Z'
+year_of_build:
+  value: 1910
+updated_at: '2026-12-09'
