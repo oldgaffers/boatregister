@@ -39,14 +39,14 @@ jobs:
         run:
           python -m poetry run python update_lmd "${{ steps.changed-boats.outputs.BOATS }}" >> "$GITHUB_OUTPUT"
           echo ok
-      - name: trigger AWS updates
-        env:
-          CHANGED_FILES: ${{ steps.changed-files.outputs.FILES }}
-          CHANGED_BOATS: ${{ steps.changed-boats.outputs.BOATS }}
-        run: |
-          echo $CHANGED_BOATS
-          curl -H 'content-type: application/json' -X POST https://5li1jytxma.execute-api.eu-west-1.amazonaws.com/default/public/update -d "$CHANGED_BOATS"
-          echo ok
+#      - name: trigger AWS updates
+#        env:
+#          CHANGED_FILES: ${{ steps.changed-files.outputs.FILES }}
+#          CHANGED_BOATS: ${{ steps.changed-boats.outputs.BOATS }}
+#        run: |
+#          echo $CHANGED_BOATS
+#          curl -H 'content-type: application/json' -X POST https://5li1jytxma.execute-api.eu-west-1.amazonaws.com/default/public/update -d "$CHANGED_BOATS"
+#          echo ok
       - name: trigger gallery updates
         env:
           CHANGED_BOATS: ${{ steps.changed-boats.outputs.BOATS }}
