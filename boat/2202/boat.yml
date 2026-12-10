@@ -21,6 +21,7 @@ spar_material: wood
 selling_status: for_sale
 for_sales:
 - created_at: '2026-11-17T15:18:45.633Z'
+  asking_price: 21500
   sales_text: |-
     Built by Charlie Ward at the renowned Norfolk Boatyard in 1997, *Zingaresca* is
     Norfolk Gypsy No. 115 and one of the younger boats in the fleet.
@@ -70,7 +71,10 @@ for_sales:
     * Boarding ladder
     * Plus much more
   flexibility: normal
-  asking_price: 21500
+  summary: |-
+    final price confirmed by seller. New owner urged to join OGA
+  date_sold: '2026-12-10T12:19:37.092Z'
+  sale_price: 20000
 home_country: UK
 home_port: Beaulieu
 hull_form: centre-boarder
@@ -79,8 +83,8 @@ ownerships:
 - member: 6878
   id: 35390
   start: 2026
+  end: 2026
   share: 64
-  current: true
 image_key: 57Bdsg
 handicap_data:
   beam: 2.286
@@ -92,7 +96,7 @@ handicap_data:
 air_draft: 8.992
 sail_type:
 - gaff
-lastModified: '2026-11-15T15:01:47Z'
+lastModified: '2026-11-17T15:21:04Z'
 year_of_build:
   value: 1997
-updated_at: '2026-11-17'
+updated_at: '2026-12-10'
