@@ -1,15 +1,15 @@
 name: Ituna
 oga_no: 354
-generic_type: Yacht
+generic_type:
+- Yacht
 rig_type: Cutter
-mainsail_type: gaff
 year: 1912
 year_is_approximate: false
 designer:
-  name: Crossfield
+- name: Crossfield
   id: af328612-7ac5-4aa8-b1fb-a5a9e8620ef0
 builder:
-  name: Crossfield
+- name: Crossfield
   id: ff7b1629-680c-4aec-8744-70c7fea1a636
 place_built: Arnside
 construction_material: wood
@@ -19,8 +19,14 @@ ownerships:
 - name: E MacKenzie-Main
   start: 2012
   share: 64
-id: 99f90b9f-a087-4b04-97e2-cdbc183a754c
+image_key: sVThG8
+handicap_data: {}
 created_at: '2020-04-25T16:47:42.829337+00:00'
-updated_at: '2022-03-26T15:57:14.407515+00:00'
-handicap_data:
-  length_on_deck: 0
+id: 99f90b9f-a087-4b04-97e2-cdbc183a754c
+sail_type:
+- gaff
+lastModified: '2023-01-02T20:28:44Z'
+year_of_build:
+  approx: false
+  value: 1912
+updated_at: '2026-12-14'
