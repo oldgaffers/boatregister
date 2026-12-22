@@ -3,7 +3,6 @@ oga_no: 509
 generic_type:
 - Yacht
 rig_type: Cutter
-mainsail_type: gaff
 short_description: |-
   *Severn* is one of ten Rivers Class Yachts built by William Crossfield and Sons
   for the Royal Mersey Yacht Club. In 2018 she was bought by Arnside Sailing Club
@@ -25,12 +24,8 @@ full_description: |-
 
   *Severn* is one of ten Rivers Class Yachts built by William Crossfield and Sons
   for the Royal Mersey Yacht Club. Six were built in 1912 with a further four in
-  1914. If it was not for the First World War it is probable that more would have
-  been built. Four other Rivers Class yachts are thought to be still in existence:
-  [*Deva*](https://www.oga.org.uk/boat_register/boat/?oga_no=268),
-  [*Dart*](https://www.oga.org.uk/boat_register/boat/?oga_no=2041),
-  [*Styx*](https://www.oga.org.uk/boat_register/boat/?oga_no=781) (all on the OGA
-  Register) and *Esk*.
+
+  1. If it was not for the First World War it is probable that more would have been built. Four other Rivers Class yachts are thought to be still in existence: [*Deva*](https://www.oga.org.uk/boat_register/boat/?oga_no=268), [*Dart*](https://www.oga.org.uk/boat_register/boat/?oga_no=2041), [*Styx*](https://www.oga.org.uk/boat_register/boat/?oga_no=781) (all on the OGA Register) and *Esk*.
 
   The Rivers Class were used largely for evening racing with a season running from
   May to July, with regatta race in July. The boats were also raced in August at
@@ -122,7 +117,7 @@ full_description: |-
   Kent Estuary at Arnside, she lies at the top of Morecambe Bay in summer just 300
   yards away from where she was built. You can see a video of her return to
   Arnside below  
-   [Return to Arnside
+    [Return to Arnside
   Video](http://arnsidesailingclub.co.uk/wp-content/uploads/2019/04/Bringing-Severn-Home-short-1.mp4)  
 
   Partly as a result of buying *Severn*, Arnside Sailing Club were selected as RYA
@@ -148,14 +143,26 @@ full_description: |-
   She was returned to her original appearance with open cockpit. Work included
   replacing all the frames, rebuilding the counter, a new mast, new safety
   equipment and engine. You can see video about the restoration below:  
-   [Severn Restoration Episode 3](http://arnsidesailingclub.co.uk/severn/)
+    [Severn Restoration Episode 3](http://arnsidesailingclub.co.uk/severn/)
 
   In June 2026 she was filmed by ITV news  
-   [ITV news
-  story](https://www.itv.com/watch/news/restored-yacht-returns-to-the-waves/9z0593w)    
+    [ITV news
+  story](https://www.itv.com/watch/news/restored-yacht-returns-to-the-waves/9z0593w) 
+          
+
+  Severn had a busy season in 2026 sailing regularly in Morecambe Bay. A launch
+  event took place at Blackpool and Fleetwood Yacht Club in May. In the
+  1900s,Crossfields supplied many early members of the club with yachts, including
+  Laura and Moya. The Royal Mersey Rivers Class are based on the Blackpool and
+  Fleetwood Jewel Class of 1911. In August she took part in the Royal Barrow
+  Festival of the Seas.
 
   If you are interested in helping maintain and sail *Severn*, contact Arnside
-  Sailing Club via their website.
+  Sailing Club via their website. Severn is based at Roa Island near Barrow but
+  comes up to Arnside on a regular basis.  
+
+  Severn has been short listed with 2027 Classic Boat Awards, which are decided by
+  a public vote.
 year: 1912
 year_is_approximate: false
 designer:
@@ -239,10 +246,14 @@ handicap_data:
   length_on_waterline: 5.639
   checked: true
   length_over_all: 7.163
+  main:
+    type: gaff
 created_at: '2020-04-25T16:50:03.365008+00:00'
 id: a0706dca-6291-4aff-beb0-0d251771316e
-lastModified: '2026-06-18T19:24:36Z'
+lastModified: '2026-06-18T21:24:05Z'
 mmsi: '232066461'
 year_of_build:
   value: 1912
-updated_at: '2026-06-18'
+sail_type:
+- gaff
+updated_at: '2026-12-22'
