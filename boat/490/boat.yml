@@ -1,16 +1,20 @@
 name: Raider
 oga_no: 490
+generic_type: []
 rig_type: Cutter
-mainsail_type: gaff
-full_description: 1998 has spent many years under cover at Martha's Vinyard, Mass.
-  Box 429 Vineyard Haven MA 02568
+full_description: |-
+  1998 has spent many years under cover at Martha's Vinyard, Mass. Box 429
+  Vineyard Haven MA 02568
 year: 1910
 year_is_approximate: false
+designer: []
 builder:
-  name: Kitto and Sons
+- name: Kitto and Sons
   id: 17765d18-db09-4fea-866f-44e41a2c8948
 place_built: Porthleven
 construction_material: wood
+previous_names:
+- Rene B
 selling_status: not_for_sale
 for_sales: []
 home_port: Vineyard Haven MA USA
@@ -18,13 +22,18 @@ ownerships:
 - name: Robert S Douglas
   start: 2012
   share: 64
-id: 19b6ea6e-918b-4978-b8b1-99944171d03d
+image_key: Fs9fTb
 handicap_data:
   beam: 4.2672
-  length_over_all: 14.630577907827359
-  length_on_waterline: 13.411363082175079
   length_on_deck: 14.6304
+  length_on_waterline: 13.411363082175079
+  length_over_all: 14.630577907827359
 created_at: '2020-04-25T16:49:45.232634+00:00'
-updated_at: '2022-03-26T15:57:14.407515+00:00'
-previous_names:
-- Rene B
+id: 19b6ea6e-918b-4978-b8b1-99944171d03d
+sail_type:
+- gaff
+lastModified: '2023-01-02T20:28:44Z'
+year_of_build:
+  approx: false
+  value: 1910
+updated_at: '2026-12-22'
