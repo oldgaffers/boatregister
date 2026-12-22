@@ -1,11 +1,12 @@
 name: Lily
 oga_no: 391
+generic_type: []
 rig_type: Cutter
-mainsail_type: gaff
 year: 1906
 year_is_approximate: false
+designer: []
 builder:
-  name: Worfolk Bros.
+- name: Worfolk Bros.
   id: 32c4dfbc-6636-4258-8a24-f074f2e7d7a4
 place_built: King's Lynn
 construction_material: wood
@@ -15,11 +16,18 @@ ownerships:
 - name: J R Springer
   start: 2012
   share: 64
-id: db025f83-f302-408a-a101-9c29856db6d2
+image_key: dJPtbr
 handicap_data:
   beam: 3.6576
-  length_over_all: 13.716166788588149
-  length_on_waterline: 9.601316752011703
   length_on_deck: 13.716
+  length_on_waterline: 9.601316752011703
+  length_over_all: 13.716166788588149
 created_at: '2020-04-25T16:48:16.229657+00:00'
-updated_at: '2022-03-26T15:57:14.407515+00:00'
+id: db025f83-f302-408a-a101-9c29856db6d2
+sail_type:
+- gaff
+lastModified: '2023-01-02T20:28:44Z'
+year_of_build:
+  approx: false
+  value: 1906
+updated_at: '2026-12-22'
