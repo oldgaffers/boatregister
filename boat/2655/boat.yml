@@ -1,27 +1,43 @@
 name: Dolce Vita
 oga_no: 2655
-generic_type: Yacht
+generic_type:
+- Yacht
 rig_type: Sloop
-mainsail_type: gaff
-short_description: <p>Dolce Vita is a Memory Class built in 1977 and re-built 2006-7.</p>
-full_description: Returned to original open boat layout 2007.
+short_description: |-
+  Dolce Vita is a Memory Class built in 1977 and re-built 2006-7.
+full_description: |-
+  Stripped back to bare hull and completely refitted in 2007 by previous owner
+  using only Iroko and joinery grade pine. Stainless steel screws and bolts used
+  throughout. Rebuild included replacement of bulkheads, coamings, floors, seats,
+  rubbing strakes and toe rails, new lead ballast, regalvanised centre plate and
+  new stainless steel pin; regalvanised metal fittings and a new mast.
+
+  Since 2015 the boat has been based in Bembridge, kept ashore in the Winter and
+  professionally looked after by Squibb’s boatyard. More recent work includes new
+  folding cabin hatch and jammer cleats for halyards (2017) and new rudder (2020).
+
+  Spars revarnished (2024). Sailed regularly up until 2025 but now replaced with
+  wooden hulled gaff cutter.
 year: 1977
 year_is_approximate: false
 designer:
-  name: Anthony Robinson
+- name: Anthony Robinson
   id: aaec4851-401d-4719-bd23-e80eb778816b
 design_class:
   name: Memory 19
   id: 7f37acf8-4c7d-4b53-a879-8ea433d372fd
 builder:
-  name: Eric Bergqvist
+- name: Eric Bergqvist
   id: 1bb81491-0c29-403b-9fc6-ac2b00e718f7
 place_built: Lymm
 construction_material: grp
 spar_material: wood
 construction_details: GRP
+previous_names:
+- Sans Souci
+- Hawfinch
+- Tegan
 selling_status: not_for_sale
-for_sales: []
 home_country: GBR
 home_port: Bembridge
 hull_form: centre-boarder
@@ -36,26 +52,28 @@ ownerships:
   start: 2015
   share: 64
   current: true
-id: 865981e8-b660-48e4-aa85-c7fd12220d3d
+  note: problem identifying owner
 image_key: LzbmQd
-thumb: https://photos.smugmug.com/photos/i-MRmLhz8/0/Th/i-MRmLhz8-Th.jpg
 handicap_data:
   thcf: 0.864822906
-  beam: 2.1336
-  draft: 0.5334
-  fore_triangle_height: 6.349061204584247
-  fore_triangle_base: 2.718849061204584
-  length_over_all: 5.7912704218483295
+  beam: 2.134
+  draft: 0.533
+  fore_triangle_height: 6.349
+  fore_triangle_base: 2.719
+  length_on_deck: 5.791
+  length_on_waterline: 5.691
+  length_over_all: 5.791
   main:
-    foot: 4.700073152889539
-    head: 3.2004389173372347
-    luff: 3.8100463301633747
-  draft_keel_down: 1.1430138990490124
-  length_on_waterline: 5.690685198732017
-  length_on_deck: 5.7912
+    foot: 4.7
+    head: 3.2
+    luff: 3.81
+    type: gaff
+  draft_keel_down: 1.143
 created_at: '2020-04-25T17:24:04.009155+00:00'
-updated_at: '2022-07-01T06:35:00.31811+00:00'
-previous_names:
-- Sans Souci
-- Hawfinch
-- Tegan
+id: 865981e8-b660-48e4-aa85-c7fd12220d3d
+sail_type:
+- gaff
+lastModified: '2025-09-13T12:27:55Z'
+year_of_build:
+  value: 1977
+updated_at: '2026-12-23'
