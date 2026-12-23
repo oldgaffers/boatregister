@@ -1,17 +1,19 @@
 name: Amulet
 oga_no: 824
+generic_type: []
 rig_type: Yawl
-mainsail_type: gaff
 year: 1891
 year_is_approximate: false
 designer:
-  name: Cox
+- name: Cox
   id: 4cf0465d-3397-4f3b-9139-701a67705c45
 builder:
-  name: Cox and Co.
+- name: Cox and Co.
   id: d8fa8787-c87d-4307-8a2e-cdeeec6a3f55
 place_built: Falmouth
 construction_material: wood
+previous_names:
+- Ivy
 selling_status: not_for_sale
 for_sales: []
 uk_part1: '95910'
@@ -19,14 +21,19 @@ ownerships:
 - name: P D Ledward
   start: 2012
   share: 64
-id: 43a68511-f882-47b2-a859-952af3d1f339
+image_key: 4LLCrW
 handicap_data:
   beam: 3.6881
   draft: 2.6213
-  length_over_all: 14.020970495001219
-  length_on_waterline: 11.887344550109729
   length_on_deck: 14.0208
+  length_on_waterline: 11.887344550109729
+  length_over_all: 14.020970495001219
 created_at: '2020-04-25T16:54:50.26263+00:00'
-updated_at: '2022-03-26T15:57:14.407515+00:00'
-previous_names:
-- Ivy
+id: 43a68511-f882-47b2-a859-952af3d1f339
+sail_type:
+- gaff
+lastModified: '2023-01-02T20:28:44Z'
+year_of_build:
+  approx: false
+  value: 1891
+updated_at: '2026-12-22'
