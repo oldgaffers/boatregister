@@ -1,14 +1,14 @@
 name: Fulmar
 oga_no: 313
+generic_type: []
 rig_type: Cutter
-mainsail_type: gaff
 year: 1901
 year_is_approximate: false
 designer:
-  name: E.H. Hamilton
+- name: E.H. Hamilton
   id: 03bf93bb-1092-49b7-8a95-49e313abc30a
 builder:
-  name: Thomas
+- name: Thomas
   id: c84eaf0c-624a-49ef-98ba-c9e9743a6a14
 place_built: Falmouth
 construction_material: wood
@@ -18,12 +18,18 @@ ownerships:
 - name: W S Amos
   start: 2012
   share: 64
-id: ef8ea696-29b8-48f0-8571-05612447d48d
+image_key: jF6jBt
 handicap_data:
   beam: 3.0175
   draft: 2.0726
-  length_over_all: 12.496951962935869
-  length_on_waterline: 10.05852231163131
   length_on_deck: 12.4968
+  length_on_waterline: 10.05852231163131
+  length_over_all: 12.496951962935869
 created_at: '2020-04-25T16:46:57.954908+00:00'
-updated_at: '2022-03-26T15:57:14.407515+00:00'
+id: ef8ea696-29b8-48f0-8571-05612447d48d
+sail_type:
+- gaff
+year_of_build:
+  approx: false
+  value: 1901
+updated_at: '2026-12-22'
