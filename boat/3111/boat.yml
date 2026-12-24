@@ -1,29 +1,32 @@
 name: Tickle
 oga_no: 3111
-generic_type: Dinghy
+generic_type:
+- Dinghy
 rig_type: Sloop
-mainsail_type: gaff
-full_description: Given to Roger Hayles 2012. She had not been used for 6 years and
-  was in very poor condition with a badly hogged keel. A colony of woodlice inhabited
-  the centreboard case. Roger rebuilt her in a year, scarphing in new plank ends,
+full_description: |-
+  Given to Roger Hayles 2012. She had not been used for 6 years and was in very
+  poor condition with a badly hogged keel. A colony of woodlice inhabited the
+  centreboard case. Roger rebuilt her in a year, scarphing in new plank ends,
   fitting fashion pieces to rebuild the stem, putting in a new hog and rebuilding
   the centreboard case as well as the tabernackle.
 year: 1962
 year_is_approximate: false
 designer:
-  name: Lew Walker
+- name: Lew Walker
   id: eb88b861-9e90-4673-9cbc-1227c2df737f
 design_class:
   name: Tideway 12
   id: 44264997-3e5a-4718-a1ff-6dbcd135f3ce
 builder:
-  name: Covic Craft
+- name: Covic Craft
   id: db6a3862-c68b-4e91-ba87-5e14e2378a21
 place_built: Leith on Sea
 construction_material: wood
 spar_material: wood
 construction_method: clinker
 construction_details: Clinker mahogany on oak
+previous_names:
+- Pride
 selling_status: not_for_sale
 for_sales: []
 hull_form: centre-boarder
@@ -38,23 +41,29 @@ ownerships:
   start: 2012
   share: 64
   current: true
-id: a7ac11df-b3b6-49d7-baf9-7596ca77863b
+image_key: xcFqF9
 handicap_data:
   thcf: 0.801
   beam: 1.4722
   fore_triangle_height: 3.200451109485491
   fore_triangle_base: 1.2954218483296758
-  length_over_all: 3.6576444769568397
+  length_on_deck: 3.6576
+  length_on_waterline: 3.6068641794684217
+  length_over_spars: 3.6576444769568397
   sailarea: 18.701496101286335
+  length_over_all: 3.6576444769568397
   main:
     foot: 2.5146366739819555
     head: 4.445068276030236
     luff: 4.445068276030236
+    type: gaff
   draft_keel_down: 6.350097537186052
-  length_over_spars: 3.6576444769568397
-  length_on_waterline: 3.6068641794684217
-  length_on_deck: 3.6576
 created_at: '2020-04-25T17:37:46.394455+00:00'
-updated_at: '2022-03-26T15:57:14.407515+00:00'
-previous_names:
-- Pride
+id: a7ac11df-b3b6-49d7-baf9-7596ca77863b
+sail_type:
+- gaff
+lastModified: '2025-09-13T12:27:55Z'
+year_of_build:
+  approx: false
+  value: 1962
+updated_at: '2026-12-24'
