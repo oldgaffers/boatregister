@@ -6,18 +6,9 @@ generic_type:
 rig_type: Cutter
 mainsail_type: gaff
 short_description: |-
-  Alberta was built in 1885 by Aldous of Brightlingsea. Totally rebuilt at Barry
-  Tester's yard at Hollowshore, 2002 - 2004, she is one of the fastest smacks
-  sailing today.
+  Alberta was built in 1885 by Aldous of Brightlingsea. Totally rebuilt at Barry Tester's yard at Hollowshore, 2002 - 2004, she is one of the fastest smacks sailing today.
 full_description: |-
-  Alberta is thought to be the first smack to be fitted with an engine. Built by
-  Aldous of Brightlingsea, as a cutter-rigged oyster smack, her fishing number is
-  CK318, registered in Colchester. She is listed on the National Historic Ships UK
-  register, visit her website from the link above.
-
-  [Visit Colm's photostream on
-  Flickr](https://www.flickr.com/photos/colmolaoi/with/14394546619) for more
-  photos of the East Coast Race, 2014.
+  Alberta is thought to be the first smack to be fitted with an engine. Built by Aldous of Brightlingsea, as a cutter-rigged oyster smack, her fishing number is CK318, registered in Colchester. She is listed on the National Historic Ships UK register, visit her website from the link above. [Visit Colm's photostream on Flickr](https://www.flickr.com/photos/colmolaoi/with/14394546619) for more photos of the East Coast Race, 2014.
 year: 1885
 year_is_approximate: false
 designer:
@@ -37,19 +28,30 @@ hull_form: long keel deep forefoot
 website: http://www.nationalhistoricships.org.uk/register/746/alberta
 image_key: zPG8WJ
 handicap_data:
-  beam: 3.581
-  draft: 1.396
-  length_on_deck: 13.564
-  length_on_waterline: 11.125
+  thcf: '1.144'
+  beam: 3.51
+  draft: 1.68
+  fore_triangle_height: 12.19
+  fore_triangle_base: 9.14
+  length_on_deck: 13.41
+  length_on_waterline: 11.13
   propellor:
-    type: fixed
-  displacement: 15429
+    type: Folding
+  topsail:
+    luff: 9.14
+    perpendicular: 3.66
+  displacement: ''
   solent:
     hull_shape: Long keel - High volume
     thcf: 1.14478710817819
+  main:
+    luff: 7.01
+    head: 6.1
+    foot: 9.14
+    type: gaff
 created_at: '2020-04-25T17:03:11.968808+00:00'
 id: 64c6ee03-14b2-45ef-ad9a-a7d1cde8a546
 lastModified: '2024-10-14T14:32:01Z'
 year_of_build:
   value: 1885
-updated_at: '2026-06-01'
+updated_at: '2026-12-26'
