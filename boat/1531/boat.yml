@@ -1,17 +1,17 @@
 name: Lona
 oga_no: 1531
-generic_type: Yacht
+generic_type:
+- Yacht
 rig_type: Cutter
-mainsail_type: gaff
-short_description: <p>Pain Clark designed three boats called &#39;Lona&#39; in the
-  1900s.</p>
+short_description: |-
+  Pain Clark designed three boats called 'Lona' in the 1900s.
 year: 1902
 year_is_approximate: false
 designer:
-  name: Clark J. Pain
+- name: Clark J. Pain
   id: f6deeaa8-366d-45d0-8dbc-e4f640b87b2e
 builder:
-  name: Burnham Yacht Building Co.
+- name: Burnham Yacht Building Co.
   id: cbdb2200-b74d-4fa1-ad09-8782b1c69ff9
 place_built: Burnham-on-Crouch
 construction_material: wood
@@ -23,20 +23,27 @@ ownerships:
 - name: T M W Burnham
   start: 1992
   share: 64
-id: a2b49dcc-f751-45a7-ac51-c6612a562ecb
+image_key: 3Gb3tZ
 handicap_data:
   thcf: 0.759135765
   beam: 2.0422
   draft: 1.2192
   fore_triangle_height: 7.162887100707144
   fore_triangle_base: 3.2766398439405022
-  main:
-    foot: 5.410265788831992
-    head: 3.931967812728603
+  length_on_waterline: 6.4008778346744695
   topsail:
     luff: 1.9812240916849548
     perpendicular: 2.3165081687393316
-  length_on_waterline: 6.4008778346744695
-  length_on_deck: 0
+  main:
+    foot: 5.410265788831992
+    head: 3.931967812728603
+    type: gaff
 created_at: '2020-04-25T17:06:23.564704+00:00'
-updated_at: '2022-03-26T15:57:14.407515+00:00'
+id: a2b49dcc-f751-45a7-ac51-c6612a562ecb
+sail_type:
+- gaff
+lastModified: '2024-01-08T21:28:18Z'
+year_of_build:
+  approx: false
+  value: 1902
+updated_at: '2026-12-28'
