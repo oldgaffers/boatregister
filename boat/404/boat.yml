@@ -1,8 +1,8 @@
 name: Tom Tit
 oga_no: 404
-generic_type: Itchen Ferry
+generic_type:
+- Itchen Ferry
 rig_type: Cutter
-mainsail_type: gaff
 short_description: |-
   Built at Fay's Yard, but built by Cave, Yachting World (1894) describes her as
   an Itchen Ferry Yacht.
@@ -12,7 +12,6 @@ full_description: |-
   Payne. As far as is known she has always been varnished. She was restored during
   the 1990s using original materials throughout including cotton sails and all
   hemp rope. She has no engine or electrics, only an emergency outboard.
-
 
   She was voted by Classic Boat as no 2 of the worlds 200 best classic boats and
   had attended regattas in Saint Tropez, Risor, Switzerland, Douarnenez, and
@@ -30,7 +29,19 @@ construction_material: wood
 spar_material: wood
 construction_method: carvel
 construction_details: Carvel
-selling_status: not_for_sale
+selling_status: for_sale
+for_sales:
+- created_at: '2026-12-28T12:12:20.464Z'
+  asking_price: 25000
+  sales_text:
+    ONO
+    Beautiful 1894 Itchen Ferry Yacht. Varnished Burma Teak planking, Archangel Pine
+    below WL, copper and bronze fastened with lead keel. Hull 95% original. Semi
+    swept teak deck, James Lawrence cotton sails.
+    *TomTit* was voted no.2 of the top 200 by Classic Boat and can be seen in CB Feb
+    2000 and April 2005. Sailed and admired in Risor, St Tropez and Douarnenez.
+    Artic trailer and cradle are available so could be delivered almost anywhere! A
+    museum piece that is ready to sail.
 home_country: GBR
 home_port: Weir Quay on the Tamar
 hull_form: long keel deep forefoot
@@ -57,6 +68,13 @@ handicap_data:
     foot: 4.929
     head: 4.051
     luff: 4.319
+    type: gaff
   checked: true
 created_at: '2020-04-25T16:48:27.532081+00:00'
 id: d39d0879-9746-4ba8-9d65-77cf7d95a282
+sail_type:
+- gaff
+lastModified: '2024-02-25T19:21:58Z'
+year_of_build:
+  value: 1894
+updated_at: '2026-12-28'
