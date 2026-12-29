@@ -1,13 +1,13 @@
 name: Suzie Cute
 oga_no: 562
+generic_type: []
 rig_type: Sloop
-mainsail_type: gaff
 year_is_approximate: false
 designer:
-  name: Ernest Collins
+- name: Ernest Collins
   id: 24275d18-b8e2-46b4-976e-b83ea548d803
 builder:
-  name: Ernest Collins
+- name: Ernest Collins
   id: 9ed1659f-184e-4d8d-9529-b4ca307d9420
 place_built: Wroxham
 construction_material: wood
@@ -17,8 +17,12 @@ ownerships:
 - name: E Mason
   start: 2012
   share: 64
-id: 54e1a61e-3814-4c4c-9e17-e3fb39631a1e
+image_key: jPSLHh
+handicap_data: {}
 created_at: '2020-04-25T16:50:53.00401+00:00'
-updated_at: '2022-03-26T15:57:14.407515+00:00'
-handicap_data:
-  length_on_deck: 0
+id: 54e1a61e-3814-4c4c-9e17-e3fb39631a1e
+sail_type:
+- gaff
+year_of_build:
+  approx: false
+updated_at: '2026-12-29'
