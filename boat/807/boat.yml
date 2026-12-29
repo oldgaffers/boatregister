@@ -1,14 +1,14 @@
 name: Demerara
 oga_no: 807
+generic_type: []
 rig_type: Ketch
-mainsail_type: gaff
 year: 1926
 year_is_approximate: false
 designer:
-  name: W. Osborne
+- name: W. Osborne
   id: 33db3b7e-2123-4476-b981-a702fd27676b
 builder:
-  name: W. Osborne and Co. Ltd.
+- name: W. Osborne and Co. Ltd.
   id: 5cfea163-ff18-4cbd-b679-fd1f2218007d
 place_built: Littlehampton
 construction_material: wood
@@ -18,12 +18,18 @@ ownerships:
 - name: E A Winter
   start: 2012
   share: 64
-id: 6221696a-5780-4611-b393-42c3eadd1a0e
+image_key: jSBq7x
 handicap_data:
   beam: 2.5908
   draft: 1.585
-  length_over_all: 10.972933430870519
-  length_on_waterline: 9.906120458424773
   length_on_deck: 10.9728
+  length_on_waterline: 9.906120458424773
+  length_over_all: 10.972933430870519
 created_at: '2020-04-25T16:54:35.608234+00:00'
-updated_at: '2022-03-26T15:57:14.407515+00:00'
+id: 6221696a-5780-4611-b393-42c3eadd1a0e
+sail_type:
+- gaff
+year_of_build:
+  approx: false
+  value: 1926
+updated_at: '2026-12-29'
