@@ -1,15 +1,15 @@
 name: Dorma
 oga_no: 1730
-generic_type: Yacht
+generic_type:
+- Yacht
 rig_type: Cutter
-mainsail_type: gaff
 year: 1923
 year_is_approximate: false
 designer:
-  name: David Hillyard
+- name: David Hillyard
   id: 775a13f5-28e1-433f-bec0-2ad3d271ca6b
 builder:
-  name: David Hillyard
+- name: David Hillyard
   id: d649c6a5-3acc-4f60-868f-7415641908a4
 place_built: Littlehampton
 construction_material: wood
@@ -23,21 +23,28 @@ ownerships:
 - name: Stephen Taylor
   start: 2005
   share: 64
-id: ccc42342-9b48-4dc7-830d-83833855f878
+image_key: FtMGff
 handicap_data:
   thcf: 0.905669673
   beam: 2.286
   draft: 1.1887
   fore_triangle_height: 7.315288953913679
   fore_triangle_base: 4.014264813460131
-  length_over_all: 7.467690807120214
+  length_on_deck: 7.4676
+  length_on_waterline: 6.858083394294074
   propellor:
     type: fixed
+  length_over_all: 7.467690807120214
   main:
     foot: 4.57205559619605
     head: 3.5052426237503047
     luff: 4.038649109973177
-  length_on_waterline: 6.858083394294074
-  length_on_deck: 7.4676
+    type: gaff
 created_at: '2020-04-25T17:09:20.913011+00:00'
-updated_at: '2022-03-26T15:57:14.407515+00:00'
+id: ccc42342-9b48-4dc7-830d-83833855f878
+sail_type:
+- gaff
+year_of_build:
+  approx: false
+  value: 1923
+updated_at: '2026-12-31'
