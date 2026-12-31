@@ -1,16 +1,17 @@
 name: Margery II
 oga_no: 144
-generic_type: Yacht
+generic_type:
+- Yacht
 rig_type: Cutter
-mainsail_type: gaff
-short_description: Margery II was built by David Hillyard in 1924
+short_description: |-
+  Margery II was built by David Hillyard in 1924
 year: 1924
 year_is_approximate: false
 designer:
-  name: David Hillyard
+- name: David Hillyard
   id: 775a13f5-28e1-433f-bec0-2ad3d271ca6b
 builder:
-  name: David Hillyard
+- name: David Hillyard
   id: d649c6a5-3acc-4f60-868f-7415641908a4
 place_built: Littlehampton
 construction_material: wood
@@ -29,12 +30,18 @@ ownerships:
 - name: E R White
   start: 1974
   share: 64
-id: 9daa4758-7eec-4a5a-8241-5599e18f5905
+image_key: rTqkg3
 handicap_data:
   beam: 2.5908
   draft: 0.7315
-  length_over_all: 9.205071933674713
-  length_on_waterline: 9.1441111923921
   length_on_deck: 9.205
+  length_on_waterline: 9.1441111923921
+  length_over_all: 9.205071933674713
 created_at: '2020-04-25T16:44:34.279153+00:00'
-updated_at: '2022-03-26T15:57:14.407515+00:00'
+id: 9daa4758-7eec-4a5a-8241-5599e18f5905
+sail_type:
+- gaff
+year_of_build:
+  approx: false
+  value: 1924
+updated_at: '2026-12-31'
