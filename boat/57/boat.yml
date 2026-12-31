@@ -1,14 +1,14 @@
 name: Illawarra
 oga_no: 57
+generic_type: []
 rig_type: Cutter
-mainsail_type: gaff
 year: 1924
 year_is_approximate: false
 designer:
-  name: David Hillyard
+- name: David Hillyard
   id: 775a13f5-28e1-433f-bec0-2ad3d271ca6b
 builder:
-  name: David Hillyard
+- name: David Hillyard
   id: d649c6a5-3acc-4f60-868f-7415641908a4
 place_built: Littlehampton
 construction_material: wood
@@ -18,12 +18,19 @@ ownerships:
 - name: H J Richmond
   start: 2012
   share: 64
-id: 5ef72e0a-ff7b-49bf-9bcc-e058b34379de
+image_key: 9xm85v
 handicap_data:
   beam: 2.6518
   draft: 1.6764
-  length_over_all: 9.266032674957327
-  length_on_waterline: 8.22970007315289
   length_on_deck: 9.2659
+  length_on_waterline: 8.22970007315289
+  length_over_all: 9.266032674957327
 created_at: '2020-04-25T16:43:19.061513+00:00'
-updated_at: '2022-03-26T15:57:14.407515+00:00'
+id: 5ef72e0a-ff7b-49bf-9bcc-e058b34379de
+sail_type:
+- gaff
+lastModified: '2023-01-02T20:28:44Z'
+year_of_build:
+  approx: false
+  value: 1924
+updated_at: '2026-12-31'
