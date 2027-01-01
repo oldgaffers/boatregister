@@ -1,26 +1,29 @@
 name: Daisy
 oga_no: 992
-generic_type: Yacht
+generic_type:
+- Yacht
 rig_type: Cutter
-mainsail_type: gaff
-short_description: <p>Daisy was owned until&nbsp;1947 by Norman Aish, who went on
-  to become the commodore of Parkstone YC, Poole</p>
-full_description: <p>Daisy was named after Robert Aish&#39;s wife, Marguerite, who
-  was always known as Daisy.</p>
+short_description: |-
+  Daisy was owned until 1947 by Norman Aish, who went on to become the commodore
+  of Parkstone YC, Poole
+full_description: |-
+  Daisy was named after Norman Aish's wife, Marguerite, who was always known as
+  Daisy.
 year: 1925
 year_is_approximate: false
 designer:
-  name: David Hillyard
+- name: David Hillyard
   id: 775a13f5-28e1-433f-bec0-2ad3d271ca6b
 builder:
-  name: David Hillyard
+- name: David Hillyard
   id: d649c6a5-3acc-4f60-868f-7415641908a4
 place_built: Littlehampton
 construction_material: wood
 construction_method: carvel
 construction_details: Carvel. Pitch pine on oak
+previous_names:
+- Big Fizzer
 selling_status: not_for_sale
-for_sales: []
 home_country: GBR
 uk_part1: '164876'
 ownerships:
@@ -39,16 +42,22 @@ ownerships:
   start: 2016
   share: 64
   current: true
-id: 769ea236-d3a4-498a-83e8-e4e146e4b6ca
+website: 
+  https://pyccruising.co.uk/wp-content/uploads/2026/02/The_Daisy_Log_Robert_Aishsingle_first_page_then_double_page.pdf
 image_key: mXxXTR
-thumb: https://photos.smugmug.com/photos/i-4GwC252/0/Th/i-4GwC252-Th.jpg
 handicap_data:
-  beam: 2.2098
-  draft: 0.6096
-  length_over_all: 7.162887100707144
-  length_on_waterline: 6.653864910997317
-  length_on_deck: 7.1628
+  beam: 2.21
+  draft: 0.61
+  length_on_deck: 7.163
+  length_on_waterline: 6.654
+  length_over_all: 7.163
+  main:
+    type: gaff
 created_at: '2020-04-25T16:58:15.422968+00:00'
-updated_at: '2022-03-26T15:57:14.407515+00:00'
-previous_names:
-- Big Fizzer
+id: 769ea236-d3a4-498a-83e8-e4e146e4b6ca
+sail_type:
+- gaff
+lastModified: '2023-01-02T20:28:44Z'
+year_of_build:
+  value: 1925
+updated_at: '2027-01-01'
